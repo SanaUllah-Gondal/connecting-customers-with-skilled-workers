@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SkillLink — Connect with Trusted Local Workers</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container">
+      <div class="logo">Skill<span>Link</span></div>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#workers">Workers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="auth-buttons">
+        <button class="btn-outline" onclick="openModal('login')">Login</button>
+        <button class="btn-primary" onclick="openModal('signup')">Sign Up</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <h1>Find Trusted Skilled Workers <br>in Minutes</h1>
+      <p>SkillLink connects you with verified plumbers, electricians, cleaners & more — right in your neighborhood.</p>
+      <div class="cta-buttons">
+        <button class="btn-primary" onclick="document.getElementById('services').scrollIntoView()">Book a Service</button>
+        <button class="btn-secondary" onclick="openModal('signup')">Join as Worker</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="service-grid">
+        <div class="service-card">
+          <i class="fas fa-wrench"></i>
+          <h3>Plumber</h3>
+          <p>Leak repair, pipe fitting, drainage issues — fast & reliable.</p>
+          <button class="btn-outline" onclick="bookService('Plumber')">Book Now</button>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-bolt"></i>
+          <h3>Electrician</h3>
+          <p>Wiring, fuse repair, installations — safe & certified.</p>
+          <button class="btn-outline" onclick="bookService('Electrician')">Book Now</button>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-broom"></i>
+          <h3>Cleaner</h3>
+          <p>Home, office, deep cleaning — hygiene you can trust.</p>
+          <button class="btn-outline" onclick="bookService('Cleaner')">Book Now</button>
+        </div>
+      </div>
+
+      <!-- Emergency Button -->
+      <div class="emergency-banner">
+        <i class="fas fa-exclamation-triangle"></i>
+        <strong>Emergency?</strong> Get help in under 30 minutes!
+        <button class="btn-danger" onclick="bookService('Emergency')">Request Emergency Help</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="how-it-works">
+    <div class="container">
+      <h2>How SkillLink Works</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Choose Service</h3>
+          <p>Select plumber, electrician, cleaner — or emergency help.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Book & Describe</h3>
+          <p>Upload photo, describe issue, confirm location & time.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Get Matched</h3>
+          <p>Nearby verified workers receive your request instantly.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <h3>Service & Review</h3>
+          <p>Complete job, pay securely, and leave feedback.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workers (Sample) -->
+  <section id="workers" class="workers">
+    <div class="container">
+      <h2>Top Rated Workers</h2>
+      <div class="workers-grid">
+        <div class="worker-card">
+          <img src="https://via.placeholder.com/100" alt="Ali Raza">
+          <h4>Ali Raza</h4>
+          <p><i class="fas fa-wrench"></i> Plumber</p>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+            <span>(42)</span>
+          </div>
+          <p class="location"><i class="fas fa-map-marker-alt"></i> Lahore, Township</p>
+          <button class="btn-outline">View Profile</button>
+        </div>
+        <div class="worker-card">
+          <img src="https://via.placeholder.com/100" alt="Sana Ullah">
+          <h4>Sana Ullah</h4>
+          <p><i class="fas fa-bolt"></i> Electrician</p>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <span>(28)</span>
+          </div>
+          <p class="location"><i class="fas fa-map-marker-alt"></i> Islamabad</p>
+          <button class="btn-outline">View Profile</button>
+        </div>
+        <div class="worker-card">
+          <img src="https://via.placeholder.com/100" alt="Hammad Javed">
+          <h4>Hammad Javed</h4>
+          <p><i class="fas fa-broom"></i> Cleaner</p>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+            <span>(19)</span>
+          </div>
+          <p class="location"><i class="fas fa-map-marker-alt"></i> Rawalpindi</p>
+          <button class="btn-outline">View Profile</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modals -->
+  <div id="modal-overlay" class="modal-overlay" onclick="closeModal()"></div>
+
+  <!-- Signup Modal -->
+  <div id="signup-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2>Sign Up</h2>
+      <form id="signup-form">
+        <input type="text" id="su-name" placeholder="Full Name" required />
+        <input type="email" id="su-email" placeholder="Email" required />
+        <input type="tel" id="su-phone" placeholder="Phone (e.g., 03001234567)" required />
+        <input type="password" id="su-pass" placeholder="Password (min 6 chars)" required minlength="6" />
+        <select id="su-role" required>
+          <option value="">Select Role</option>
+          <option value="customer">Customer</option>
+          <option value="plumber">Plumber</option>
+          <option value="electrician">Electrician</option>
+          <option value="cleaner">Cleaner</option>
+        </select>
+        <button type="submit" class="btn-primary full-width">Register</button>
+      </form>
+      <p class="switch-text">Already have an account? <a href="#" onclick="switchModal('login')">Login</a></p>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div id="login-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2>Login</h2>
+      <form id="login-form">
+        <input type="email" id="lg-email" placeholder="Email" required />
+        <input type="password" id="lg-pass" placeholder="Password" required />
+        <button type="submit" class="btn-primary full-width">Login</button>
+      </form>
+      <p class="switch-text">Don’t have an account? <a href="#" onclick="switchModal('signup')">Sign Up</a></p>
+    </div>
+  </div>
+
+  <!-- Booking Modal (Dynamic) -->
+  <div id="booking-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2 id="booking-title">Book Service</h2>
+      <form id="booking-form">
+        <input type="hidden" id="booking-service-type" />
+        <div class="form-group">
+          <label>Problem Photo (Optional)</label>
+          <input type="file" id="booking-photo" accept="image/*">
+        </div>
+        <div class="form-group">
+          <label>Description <small>(min 10 chars)</small></label>
+          <textarea id="booking-desc" rows="3" placeholder="Describe your issue..." required minlength="10"></textarea>
+        </div>
+        <div class="form-group">
+          <label>Preferred Date</label>
+          <input type="date" id="booking-date" required />
+        </div>
+        <div class="form-group">
+          <label>Time</label>
+          <input type="time" id="booking-time" required />
+        </div>
+        <button type="submit" class="btn-primary full-width">Send Request</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 SkillLink — A project by <strong>Sana Ullah</strong> & <strong>Hammad Javed</strong><br>
+      Supervised by: Nadeem Khan, Riphah International University</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
